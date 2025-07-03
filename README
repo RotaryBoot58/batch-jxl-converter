@@ -1,0 +1,6 @@
+### This is a simple and minimal script to automate a boring task
+
+# How to use
+-Make sure you have python3 installed with your system package manager and the python library called "filetype" with pip.
+-Copy the executable to /usr/local/bin for system wide usage or you can move and use it wherever you want if you know what you are doing
+-type 'batch-jxl-converter' followed by a directory with the images you want to convert and VOILÀ!
